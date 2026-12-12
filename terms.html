@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#050506">
+<title>Terms of Service - Noble</title>
+<meta name="description" content="Noble Terms of Service.">
+<link rel="icon" type="image/png" sizes="192x192" href="favicon-192.png">
+<link rel="icon" type="image/png" sizes="48x48" href="favicon-48.png">
+<link rel="shortcut icon" href="favicon.ico">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap">
+<script>
+(function () {
+  var dark = true;
+  try {
+    dark = localStorage.getItem('noble-docs-theme') !== 'light';
+  } catch (e) {}
+  if (dark) {
+    document.documentElement.classList.add('dark');
+  }
+})();
+</script>
+<style>
+:root{
+  --bg:#ffffff;
+  --bg-subtle:#fafafa;
+  --code-bg:#f7f7f8;
+  --text:#18181b;
+  --muted:#71717a;
+  --border:#e4e4e7;
+  --accent:#d92d20;
+  --accent-soft:rgba(217,45,32,.08);
+  --ring:rgba(217,45,32,.14);
+  --font:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif;
+  --mono:'Geist Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  --scroll-thumb:#cbcbd2;
+  color-scheme:light;
+}
+html.dark{
+  --bg:#202023;
+  --bg-subtle:#2a2a2d;
+  --code-bg:#363636;
+  --text:#f2f2f4;
+  --muted:#a3a3ab;
+  --border:#363636;
+  --accent:#ff5548;
+  --accent-soft:rgba(255,85,72,.12);
+  --ring:rgba(255,85,72,.2);
+  --scroll-thumb:#4a4a50;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font-family:var(--font);font-size:16px;line-height:1.7;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+[hidden]{display:none!important}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+code,pre{font-family:var(--mono)}
+button{font:inherit}
+::selection{background:var(--accent-soft)}
+
+/* scrollbars */
+html{scrollbar-width:thin;scrollbar-color:var(--scroll-thumb) transparent}
+::-webkit-scrollbar{width:12px;height:12px}
+::-webkit-scrollbar-track{background:transparent}
+::-webkit-scrollbar-thumb{background:var(--scroll-thumb);border:3px solid var(--bg);border-radius:999px;background-clip:padding-box}
+::-webkit-scrollbar-thumb:hover{background:var(--accent);border:3px solid var(--bg);background-clip:padding-box}
+::-webkit-scrollbar-corner{background:transparent}
+
+/* navbar */
+.navbar{position:fixed;top:0;left:0;right:0;z-index:90;height:60px;background:var(--bg);border-bottom:1px solid var(--border)}
+.navbar-inner{height:100%;max-width:1440px;margin:0 auto;padding:0 20px;display:grid;grid-template-columns:1fr minmax(240px,420px) 1fr;align-items:center;gap:18px}
+.brand{display:inline-flex;align-items:center;gap:10px;justify-self:start;font-size:15px;font-weight:650;letter-spacing:-.01em}
+.noble-logo{width:26px;height:26px;display:inline-block;background:var(--accent);mask:url(assets/noble-icon.png) center/contain no-repeat;-webkit-mask:url(assets/noble-icon.png) center/contain no-repeat}
+.navbar-right{justify-self:end;display:flex;align-items:center;gap:6px}
+.icon-btn{width:34px;height:34px;display:inline-flex;align-items:center;justify-content:center;appearance:none;border:1px solid transparent;border-radius:7px;background:transparent;color:var(--muted);cursor:pointer;transition:background .15s,color .15s,border-color .15s}
+.icon-btn:hover{background:var(--bg-subtle);border-color:var(--border);color:var(--text)}
+.icon-moon{display:none}
+html.dark .icon-sun{display:none}
+html.dark .icon-moon{display:inline-flex}
+
+/* main */
+.main{padding-top:60px;min-height:100vh}
+.content{max-width:720px;margin:0 auto;padding:64px 24px 96px}
+.page-header{margin:0 0 32px;padding-bottom:24px;border-bottom:1px solid var(--border)}
+.eyebrow{margin:0 0 10px;font-size:12px;font-weight:650;text-transform:uppercase;letter-spacing:.1em;color:var(--accent)}
+.page-header h1{margin:0;font-size:40px;font-weight:700;line-height:1.1;letter-spacing:-.03em}
+.lede{max-width:680px;margin:16px 0 0;color:var(--muted);font-size:16px}
+
+/* sections */
+.section{margin:0 0 48px}
+.section h2{margin:0 0 12px;font-size:22px;font-weight:650;letter-spacing:-.02em}
+.section p{margin:0 0 12px;color:var(--text);line-height:1.7}
+.section ul{margin:0 0 12px;padding-left:22px;color:var(--text)}
+.section li{margin:0 0 8px;line-height:1.6}
+.section strong{color:var(--text);font-weight:600}
+.section code{padding:1px 5px;border:1px solid var(--border);border-radius:4px;background:var(--code-bg);color:var(--text);font-size:.92em}
+
+/* footer */
+.footer{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 20px;margin-top:48px;padding-top:24px;border-top:1px solid var(--border);color:var(--muted);font-size:12.5px}
+.footer a:hover{color:var(--accent)}
+
+@media (max-width:760px){
+  .navbar-inner{grid-template-columns:auto minmax(0,1fr) auto;gap:10px;padding:0 14px}
+  .content{padding:48px 18px 80px}
+  .page-header h1{font-size:32px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+}
+</style>
+</head>
+<body>
+
+<header class="navbar">
+  <div class="navbar-inner">
+    <a class="brand" href="index.html" aria-label="Noble home">
+      <span class="noble-logo" aria-hidden="true"></span>
+      <span class="brand-name">Noble</span>
+    </a>
+    <div class="navbar-right">
+      <button class="icon-btn" id="theme-toggle" type="button" aria-label="Switch theme">
+        <span class="icon-sun"><svg width="17" height="17" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="9" r="3.25"/><path d="M9 1.75V3.25"/><path d="M9 14.75V16.25"/><path d="M16.25 9H14.75"/><path d="M3.25 9H1.75"/><path d="M14.127 3.873L13.066 4.934"/><path d="M4.934 13.066L3.873 14.127"/><path d="M14.127 14.127L13.066 13.066"/><path d="M4.934 4.934L3.873 3.873"/></svg></span>
+        <span class="icon-moon"><svg width="17" height="17" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15.25 10.75C14.5 11.06 13.69 11.25 12.84 11.25C9.46 11.25 6.75 8.54 6.75 5.16C6.75 4.31 6.94 3.5 7.25 2.75C4.6 3.55 2.75 6.03 2.75 8.91C2.75 12.47 5.53 15.25 9.09 15.25C11.97 15.25 14.45 13.4 15.25 10.75Z"/></svg></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main class="main">
+  <div class="content">
+    <header class="page-header">
+      <p class="eyebrow">Legal</p>
+      <h1>Terms of Service</h1>
+      <p class="lede">Last updated: December 2026. By using Noble, you agree to these terms.</p>
+    </header>
+
+    <section class="section">
+      <h2>No data collection</h2>
+      <p>Noble does not collect, store, or transmit any personal data, usage analytics, or identifiers. There is no telemetry, no crash reporting, and no account system. Your scripts, files, and activity remain entirely on your machine.</p>
+    </section>
+
+    <section class="section">
+      <h2>Network requests</h2>
+      <p>The application makes outbound requests for the following purposes only:</p>
+      <ul>
+        <li>Checking for a new version by comparing the local build hash with the latest release information hosted on our update endpoint.</li>
+        <li>Downloading the updated binary when a newer version is available.</li>
+        <li>Fetching the current service status (maintenance, outage, or degraded performance) to display a non-intrusive banner.</li>
+      </ul>
+      <p>These requests contain no user-identifiable information. They are standard HTTP GET requests that retrieve public JSON or binary assets.</p>
+    </section>
+
+    <section class="section">
+      <h2>Local file verification</h2>
+      <p>On startup, Noble may compare the checksums of its own local files against the expected values from the update manifest. This ensures the installation has not been corrupted or tampered with. No file contents are uploaded; the comparison happens entirely on your device.</p>
+    </section>
+
+    <section class="section">
+      <h2>Third-party services</h2>
+      <p>The status check connects to a public endpoint. The update check connects to the release asset host. No third-party analytics, advertising, or tracking scripts are embedded.</p>
+    </section>
+
+    <section class="section">
+      <h2>License</h2>
+      <p>Noble is provided free of charge for personal use. You may not redistribute, sell, or bundle the executable or its components without permission. Reverse engineering, decompiling, or modifying the binary is prohibited.</p>
+    </section>
+
+    <section class="section">
+      <h2>Disclaimer</h2>
+      <p>Noble is provided "as is" without warranty of any kind. The authors are not liable for any damage, data loss, or account action resulting from its use. Use at your own risk.</p>
+    </section>
+
+    <section class="section">
+      <h2>Changes</h2>
+      <p>These terms may be updated. Continued use after changes constitutes acceptance. The latest version is always available at this URL.</p>
+    </section>
+
+    <footer class="footer">
+      <span>Noble</span>
+      <a href="index.html">Back to home</a>
+    </footer>
+  </div>
+</main>
+
+<script>
+(function () {
+  var root = document.documentElement;
+  var themeBtn = document.getElementById('theme-toggle');
+  var themeMeta = document.querySelector('meta[name="theme-color"]');
+  function syncTheme() {
+    var dark = root.classList.contains('dark');
+    themeBtn.setAttribute('aria-label', dark ? 'Switch to light theme' : 'Switch to dark theme');
+    if (themeMeta) { themeMeta.setAttribute('content', dark ? '#202023' : '#ffffff'); }
+  }
+  themeBtn.addEventListener('click', function () {
+    var dark = !root.classList.contains('dark');
+    root.classList.toggle('dark', dark);
+    try { localStorage.setItem('noble-docs-theme', dark ? 'dark' : 'light'); } catch (e) {}
+    syncTheme();
+  });
+  syncTheme();
+})();
+</script>
+</body>
+</html>
